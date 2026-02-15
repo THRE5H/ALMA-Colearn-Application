@@ -69,8 +69,8 @@ Then open **http://localhost:3000** in your browser.
 
 ### Live Demo
 
-A deployed version is available at: **[link]**  
-*(Contact maintainer to ensure it's active before testing)*
+A deployed version is available at: **[https://alma-colearn-application.vercel.app/]**  
+*(Kindly contact me if you find an issue while visiting the link)*
 
 ---
 
@@ -215,13 +215,13 @@ LLM Feedback: "⚡ Correct answer, but can you explain WHY it's logarithmic? Wha
 | Component | Technology |
 |-----------|-----------|
 | **Frontend** | Next.js, React, TailwindCSS |
-| **LLM Provider** | Groq API (Llama/Mixtral models) |
+| **LLM Provider** | Groq API (LLM: LLama3 70B) |
 | **State Management** | React hooks + localStorage |
 | **Deployment** | Vercel |
 
 ### How the LLM is Controlled
 
-The magic is in the **prompts**. Each mode has its own template that strictly defines LLM behavior:
+The magic is in the **prompts Engineering**. Each mode has its own template that strictly defines **LLM** behavior:
 
 **Tutor Mode:**
 ```
@@ -337,63 +337,6 @@ Different modes use different temperature settings:
 
 ---
 
-## ⚠️ Current Limitations
-
-### Known Issues
-
-1. **No Fluid Mode Switching**
-   - Can't smoothly transition mid-conversation (e.g., Tutor → Ask Mode)
-   - Real learning isn't this rigid
-
-2. **Fixed Plans in Ask Mode**
-   - Once you choose a plan, you're committed
-   - Can't tweak parameters halfway through
-
-3. **No Emotional Intelligence**
-   - LLM can't detect frustration, confusion, or boredom
-   - Points don't capture affective states
-
-4. **Single-Player Only**
-   - No peer collaboration features
-   - Would be more powerful with student-to-student interaction
-
-5. **Limited Conversation Depth Metrics**
-   - Only tracks points, not learning quality
-   - No measure of conceptual understanding
-
----
-
-## 🔮 Future Vision
-
-### Short-Term Enhancements
-
-- [ ] **Fluid Mode Switching**  
-  LLM suggests: *"You seem stuck, want to switch to Tutor Mode?"*
-
-- [ ] **Interactive Plans (Ask Mode)**  
-  Allow parameter tweaking: *"What if we change this step?"*
-
-- [ ] **Emotion-Aware Responses**  
-  Detect frustration → Offer encouragement  
-  Detect boredom → Increase challenge
-
-### Long-Term Goals
-
-- [ ] **Multi-Student Collaboration**  
-  Two students + LLM mediator for group learning
-
-- [ ] **Deeper Analytics**  
-  - Conversation depth scoring
-  - Conceptual understanding assessment
-  - Learning trajectory visualization
-
-- [ ] **Adaptive Difficulty**  
-  LLM adjusts question complexity based on performance
-
-- [ ] **Cross-Mode Insights**  
-  *"You excel in Discussion but struggle in Quiz—let's work on factual recall"*
-
----
 
 ## 📊 Quick Reference
 
@@ -418,34 +361,4 @@ Different modes use different temperature settings:
 
 ---
 
-## 🤝 Contributing
 
-This is a research project for the ALMA PhD application. Feedback and suggestions are welcome!
-
-**Contact:** [Your Email]  
-**Project:** ALMA Project - mar.perez-sanagustin@irit.fr
-
----
-
-## 📄 License
-
-[Specify your license here]
-
----
-
-## 🙏 Acknowledgments
-
-- **ALMA Project** for the theoretical framework
-- **Groq** for LLM inference API
-- **Gomez et al. (2024)** for interaction pattern taxonomy
-- **Villalobos et al. (2024)** for learning analytics insights
-
----
-
-## 📚 Related Research
-
-This project implements collaborative learning patterns identified in:
-
-- Gomez, C., et al. (2024). *Human-AI collaboration is not very collaborative yet*
-- Villalobos, E., et al. (2024). *The Mediating Role of Learning Analytics*
-- Kotorov, I., et al. (2024). *Supporting Decision-Making for Teaching Innovation*
