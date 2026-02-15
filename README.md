@@ -13,8 +13,7 @@ An intelligent learning platform where AI acts as your coach, not an answer mach
 - [🎮 The Four Learning Modes](#-the-four-learning-modes)
 - [🏗️ System Architecture](#️-system-architecture)
 - [✅ Testing Guide](#-testing-guide)
-- [⚠️ Current Limitations](#️-current-limitations)
-- [🔮 Future Vision](#-future-vision)
+  
 
 ---
 
